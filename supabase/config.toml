@@ -1,0 +1,16 @@
+project_id = "culnmzibqpvjdmaeykaj"
+
+[functions.scene-understanding]
+verify_jwt = true
+
+[functions.conversational-ai]
+verify_jwt = true
+
+[functions.navigation]
+verify_jwt = true
+
+[functions.speech-to-text]
+verify_jwt = true
+
+[functions.text-to-speech]
+verify_jwt = true
